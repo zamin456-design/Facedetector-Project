@@ -1,5 +1,4 @@
 import cv2
-import mediapipe
 face_classifier = cv2.CascadeClassifier(
     r"C:/Users/Dell/Desktop/Facedetector Project/haarcascade_frontalface_default.xml"
 )
